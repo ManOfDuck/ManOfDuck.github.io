@@ -35,6 +35,23 @@
   description: An arcade-inspired bullet hell space shooter with a unique relationship between speed, firepower, and player hitbox. We based the game on an old concept of mine, and I served as the lead designer and gameplay programmer.
   link: https://ryandavidsondev.itch.io/star-charger
 
+- title: Cartridge Swap
+  alignment: right
+  imagefolder: Cartridge-Swap
+  images:
+    - src: tetris-game.png
+      alt: Catridge Swap Tetris Game
+    - src: vampire-survivors.png
+      alt: Cartridge Swap Roguelike Game
+    - src: cup-game.png
+      alt: Cartridge Swap Cup-swapping Gmae
+  skills:
+    - Developed 3 simple games in different styles and a system to swap between them while preserving state
+    - Created prototype in two weeks to discover whether or not the concept worked well (it did!)
+    - Prioritized core features that were essential to answering the question of the prototype, sacrificing detailed art, sound, and extra features like held blocks in Tetris
+  description: A Wario-Ware-Style game that swaps between several games at random intervals, forcing the player to multitask and keep the state of each game in mind! This prototype is one of my favorite concepts I've worked on, and definitely one I want to develop a bit further!
+  link: https://iwarren.itch.io/cartridge-swap
+
 - title: ...and more!
   alignment: right
   description: This portfolio is still under construction, please check back later!
