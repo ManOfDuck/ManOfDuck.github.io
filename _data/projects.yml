@@ -52,3 +52,8 @@
   description: A Wario-Ware-Style game that swaps between several games at random intervals, forcing the player to multitask and keep the state of each game in mind! This prototype is one of my favorite concepts I've worked on, and definitely one I want to develop a bit further!
   link: https://iwarren.itch.io/cartridge-swap
 
+- title: ...and more!
+  alignment: left
+  description: Check out my itch.io for a list of some more projets!
+  link: https://iwarren.itch.io
+
